@@ -1,0 +1,4 @@
+Source_ID,Target_ID,Interaction_Type,Timestamp,Propagation_Path
+U004,T101,REPLIED_TO,2026-04-15 10:05:00,Direct
+U001,T102,RETWEETED,2026-04-15 10:20:00,Primary Cascade
+U002,U001,FOLLOWS,2026-03-01 12:00:00,Network Edge

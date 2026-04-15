@@ -1,0 +1,5 @@
+User_ID,Username,Followers_Count,Is_Verified,Risk_Score (Initial)
+U001,NewsFast_BD,50000,TRUE,0.1
+U002,Viral_Master,120000,FALSE,0.8
+U003,BUBT_Official,15000,TRUE,0.05
+U004,Truth_Seeker,2000,FALSE,0.4
